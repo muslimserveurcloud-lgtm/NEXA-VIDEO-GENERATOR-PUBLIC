@@ -5,7 +5,7 @@ description = "Telegram-first AI video generation platform"
 requires-python = ">=3.11"
 
 [tool.pytest.ini_options]
-asyncio_mode = "auto"
+pythonpath = ["."]
 testpaths = ["tests"]
 
 [tool.ruff]
